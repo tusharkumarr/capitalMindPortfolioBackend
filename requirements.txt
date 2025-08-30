@@ -1,0 +1,11 @@
+requests
+beautifulsoup4
+pandas
+numpy
+scikit-learn
+gensim
+matplotlib
+plotly
+tqdm
+selenium
+webdriver-manager
